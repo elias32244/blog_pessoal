@@ -1,0 +1,29 @@
+{
+  "name": "blog_pessoal",
+  "version": "1.0.0",
+  "description": "Projeto Blog Pessoal - NestJS",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0",
+    "@nestjs/platform-express": "^10.0.0",
+    "@nestjs/typeorm": "^10.0.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0",
+    "typeorm": "^0.3.19",
+    "mysql2": "^3.9.0"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.0.0",
+    "@nestjs/schematics": "^10.0.0",
+    "@nestjs/testing": "^10.0.0",
+    "typescript": "^5.4.0",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2"
+  }
+}
